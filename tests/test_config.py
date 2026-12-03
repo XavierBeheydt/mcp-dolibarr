@@ -4,9 +4,9 @@
 import pytest
 from typer.testing import CliRunner
 
-from mcp_dolibarr import __main__ as cli
-from mcp_dolibarr.__main__ import serve
-from mcp_dolibarr.config import Settings
+from dolibarr_mcp import __main__ as cli
+from dolibarr_mcp.__main__ import serve
+from dolibarr_mcp.config import Settings
 
 runner = CliRunner()
 

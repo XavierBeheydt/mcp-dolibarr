@@ -9,8 +9,8 @@ Build from the project root; the image runs the streamable HTTP transport on
 port 8000:
 
 ```sh
-podman build -t mcp-dolibarr -f Containerfile .
-podman run --rm --env-file .env -p 127.0.0.1:8000:8000 mcp-dolibarr
+podman build -t dolibarr-mcp -f Containerfile .
+podman run --rm --env-file .env -p 127.0.0.1:8000:8000 dolibarr-mcp
 ```
 
 The endpoint is `http://127.0.0.1:8000/mcp`. The image has no

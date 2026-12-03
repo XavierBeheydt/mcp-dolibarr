@@ -1,4 +1,4 @@
-# mcp-dolibarr
+# Dolibarr MCP
 
 An [MCP](https://modelcontextprotocol.io) server for the
 [Dolibarr](https://www.dolibarr.org) ERP/CRM REST API: lets Claude, or any MCP
@@ -29,7 +29,7 @@ this server allows.
 ## Configuration
 
 Each setting is an environment variable and, except the API key, a command-line
-option (`--url`, `--port`... see `mcp-dolibarr --help`). The option
+option (`--url`, `--port`... see `dolibarr-mcp --help`). The option
 wins over the variable, which wins over the `.env` file of the working directory
 (copy `.env.example`), which wins over the default. Keep the API key in the
 environment or in `.env`: an option would show in `ps` and in the shell history.
@@ -49,21 +49,21 @@ environment or in `.env`: an option would show in `ps` and in the shell history.
 Requires [uv](https://docs.astral.sh/uv/).
 
 ```sh
-uv run mcp-dolibarr
+uv run dolibarr-mcp
 ```
 
 Claude Code, over stdio:
 
 ```sh
-claude mcp add dolibarr -- uv run --directory /path/to/mcp-dolibarr mcp-dolibarr
+claude mcp add dolibarr -- uv run --directory /path/to/dolibarr-mcp dolibarr-mcp
 ```
 
 Container, over HTTP (see the
 [container-build](.agents/skills/container-build/SKILL.md) skill):
 
 ```sh
-podman build -t mcp-dolibarr -f Containerfile .
-podman run --rm --env-file .env -p 127.0.0.1:8000:8000 mcp-dolibarr
+podman build -t dolibarr-mcp -f Containerfile .
+podman run --rm --env-file .env -p 127.0.0.1:8000:8000 dolibarr-mcp
 ```
 
 The HTTP transport has no authentication: keep it on localhost, or behind a
