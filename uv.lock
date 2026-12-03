@@ -843,7 +843,7 @@ wheels = [
 ]
 
 [[package]]
-name = "mcp-dolibarr"
+name = "dolibarr-mcp"
 version = "0.0.0"
 source = { editable = "." }
 dependencies = [

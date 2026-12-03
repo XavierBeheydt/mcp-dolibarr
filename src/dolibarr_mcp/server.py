@@ -28,8 +28,8 @@ READ_ONLY = "\nThis server is read-only: it cannot change anything in Dolibarr.\
 
 def build_server(api: Dolibarr, allow_write: bool) -> FastMCP:
     mcp = FastMCP(
-        "dolibarr",
-        version=version("mcp-dolibarr"),
+        "Dolibarr MCP",
+        version=version("dolibarr-mcp"),
         instructions=INSTRUCTIONS + ("" if allow_write else READ_ONLY),
     )
     for module in MODULES:
