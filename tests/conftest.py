@@ -10,8 +10,8 @@ import httpx
 import pytest
 from fastmcp import Client
 
-from mcp_dolibarr.client import Dolibarr
-from mcp_dolibarr.server import build_server
+from dolibarr_mcp.client import Dolibarr
+from dolibarr_mcp.server import build_server
 
 URL = "https://erp.test/api/index.php"
 

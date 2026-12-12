@@ -18,4 +18,4 @@ ENV PATH=/app/.venv/bin:$PATH \
     MCP_PORT=8000
 USER mcp
 EXPOSE 8000
-CMD ["mcp-dolibarr"]
+CMD ["dolibarr-mcp"]

@@ -44,4 +44,4 @@ async def test_write_tools_are_annotated(connect) -> None:
 
 async def test_server_announces_its_own_version(connect) -> None:
     async with connect() as client:
-        assert client.server_info.version == version("mcp-dolibarr")
+        assert client.server_info.version == version("dolibarr-mcp")

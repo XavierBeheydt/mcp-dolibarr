@@ -154,7 +154,7 @@ Each addition is listed in [Skills](#skills) in the same change.
 
 ## New MCP tool
 
-A Dolibarr resource gets its tools in `src/mcp_dolibarr/tools/<resource>.py`,
+A Dolibarr resource gets its tools in `src/dolibarr_mcp/tools/<resource>.py`,
 registered from `server.py`; read [docs/tools.md](docs/tools.md) first, and
 check the Dolibarr endpoint in the code of the oldest supported version (see
 the [dolibarr-api](.agents/skills/dolibarr-api/SKILL.md) skill). Keep

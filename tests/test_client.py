@@ -4,7 +4,7 @@
 import pytest
 from conftest import MockDolibarr
 
-from mcp_dolibarr.client import Dolibarr, DolibarrError, compact
+from dolibarr_mcp.client import Dolibarr, DolibarrError, compact
 
 pytestmark = pytest.mark.anyio
 
